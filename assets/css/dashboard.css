@@ -1,0 +1,36 @@
+/* Dashboard Specific Styles (Customer, Admin, Staff) */
+
+/* --- Dashboard Sidebar --- */
+.sidebar {
+    height: 100%;
+    min-height: calc(100vh - 100px); /* Adjusted for nav bar */
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-subtle);
+    border-radius: var(--border-radius-lg);
+    padding: 1rem;
+}
+.sidebar .nav-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 0.75rem;
+    transition: all 0.2s ease;
+    color: var(--text-color) !important;
+}
+.sidebar .nav-link.active {
+    background-color: var(--primary-blue);
+    color: white !important;
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.2);
+}
+.sidebar .nav-link:hover:not(.active) {
+    background-color: var(--bg-light);
+    transform: translateX(3px);
+}
+
+.dashboard-layout { 
+    padding-top: 100px; 
+    padding-bottom: 3rem;
+}
+.dashboard-layout .container-fluid {
+    min-height: 80vh;
+}

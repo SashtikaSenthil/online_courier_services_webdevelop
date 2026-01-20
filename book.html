@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransiGo | Book New Parcel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top" id="main-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="uil uil-box me-2"></i>Transi<span class="text-primary">Go</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="book.html">Book Parcel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="track.html">Track Parcel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="login.html" class="btn btn-outline-primary me-2 border-2 rounded-pill d-none d-lg-block">
+                            <i class="uil uil-user me-1"></i> Login
+                        </a>
+                        <a href="register.html" class="btn btn-primary rounded-pill">
+                            Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="page-content">
+        <div class="book-parcel-page py-5">
+            <div class="container py-5">
+                <h2 class="text-center fw-bold mb-5 pt-4">Book a New Parcel</h2>
+                
+                <div class="card p-4 p-md-5 mx-auto" style="max-width: 800px;">
+                    <form id="parcel-booking-form">
+                        
+                        <section class="mb-4">
+                            <h4 class="mb-3 text-primary"><i class="uil uil-exchange me-2"></i> Sender & Receiver</h4>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="card p-3 h-100 bg-light">
+                                        <h6 class="fw-bold mb-3">Sender Details</h6>
+                                        <input type="text" class="form-control mb-2" placeholder="Full Name" required>
+                                        <input type="email" class="form-control mb-2" placeholder="Email" required>
+                                        <input type="tel" class="form-control mb-2" placeholder="Phone Number" required>
+                                        <textarea class="form-control" placeholder="Pickup Address" rows="2" required></textarea>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="card p-3 h-100 bg-light">
+                                        <h6 class="fw-bold mb-3">Receiver Details</h6>
+                                        <input type="text" class="form-control mb-2" placeholder="Full Name" required>
+                                        <input type="email" class="form-control mb-2" placeholder="Email" required>
+                                        <input type="tel" class="form-control mb-2" placeholder="Phone Number" required>
+                                        <textarea class="form-control" placeholder="Delivery Address" rows="2" required></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <hr class="my-4">
+
+                        <section class="mb-4">
+                            <h4 class="mb-3 text-primary"><i class="uil uil-box me-2"></i> Parcel Information</h4>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="input-group">
+                                        <input type="number" class="form-control" placeholder="Weight" min="0.1" step="0.1" required>
+                                        <span class="input-group-text bg-primary text-white" style="border-radius: 0 1rem 1rem 0 !important;">KG</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <select class="form-select" required>
+                                        <option selected disabled>Parcel Type</option>
+                                        <option>Document</option>
+                                        <option>Small Package</option>
+                                        <option>Medium Box</option>
+                                        <option>Large Item</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" placeholder="Description of Contents (Optional)" rows="2"></textarea>
+                                </div>
+                            </div>
+                        </section>
+
+                        <hr class="my-4">
+
+                        <section class="mb-5">
+                            <h4 class="mb-3 text-primary"><i class="uil uil-car-sideview me-2"></i> Delivery Mode</h4>
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card card-hover p-3 text-center h-100 bg-light">
+                                        <input type="radio" id="modeStandard" name="delivery_mode" class="d-none" required checked>
+                                        <label for="modeStandard" class="d-block cursor-pointer">
+                                            <i class="uil uil-truck fs-3 text-secondary mb-2"></i>
+                                            <p class="fw-bold mb-0">Standard</p>
+                                            <small class="text-muted">3-5 Days</small>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card card-hover p-3 text-center h-100 bg-light">
+                                        <input type="radio" id="modeExpress" name="delivery_mode" class="d-none">
+                                        <label for="modeExpress" class="d-block cursor-pointer">
+                                            <i class="uil uil-fast-mail fs-3 text-primary mb-2"></i>
+                                            <p class="fw-bold mb-0 text-primary">Express</p>
+                                            <small class="text-muted">1-2 Days</small>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card card-hover p-3 text-center h-100 bg-light">
+                                        <input type="radio" id="modeSameDay" name="delivery_mode" class="d-none">
+                                        <label for="modeSameDay" class="d-block cursor-pointer">
+                                            <i class="uil uil-motor-bike fs-3 text-danger mb-2"></i>
+                                            <p class="fw-bold mb-0 text-danger">Same Day</p>
+                                            <small class="text-muted">Local Only</small>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                Confirm & Book Parcel
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-gradient text-center mt-5">
+        <div class="container">
+            <div class="row py-3">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">TransiGo</h5>
+                    <p class="small">Modern Logistics, Simplified.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="track.html">Track</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Connect</h5>
+                    <div class="fs-4">
+                        <a href="#" class="me-3"><i class="uil uil-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="uil uil-twitter"></i></a>
+                        <a href="#"><i class="uil uil-linkedin-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 border-white opacity-25">
+            <p class="small mb-0">© 2025 TransiGo. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
